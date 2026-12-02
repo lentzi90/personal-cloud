@@ -2,7 +2,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 # Provides a default StorageClass on Talos clusters in CI (Talos has none, unlike KinD).
 resources:
-- github.com/rancher/local-path-provisioner/deploy?ref=v0.0.37
+- github.com/rancher/local-path-provisioner/deploy?ref=v0.0.38
 patches:
 - target:
     kind: Namespace
