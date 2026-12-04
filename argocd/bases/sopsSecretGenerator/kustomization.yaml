@@ -6,7 +6,7 @@ resources:
 
 images:
 - name: alpine
-  newTag: 3.24.4
+  newTag: 3.25.0
 - name: registry.fedoraproject.org/fedora
   newTag: "43"
 
