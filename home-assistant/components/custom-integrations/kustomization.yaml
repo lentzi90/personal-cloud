@@ -19,5 +19,6 @@ configMapGenerator:
   - install.sh
   - integrations/auth_oidc.env
   - integrations/goecharger_api2.env
+  - integrations/personal_weather_station.env
   - integrations/solarman.env
   - integrations/vag_connect.env
