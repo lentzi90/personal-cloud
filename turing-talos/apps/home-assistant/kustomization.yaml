@@ -9,6 +9,7 @@ resources:
 - namespace.yaml
 - httproute.yaml
 - externalsecret.yaml
+- weather-service.yaml
 
 components:
 - ../../../home-assistant/components/keycloak-sso
@@ -19,7 +20,7 @@ configMapGenerator:
 # Custom integrations to install, see components/custom-integrations.
 - name: home-assistant-integrations-enabled
   literals:
-  - enabled=auth_oidc goecharger_api2 solarman vag_connect
+  - enabled=auth_oidc goecharger_api2 personal_weather_station solarman vag_connect
 - name: home-assistant-oidc-config
   files:
   - auth_oidc.yaml

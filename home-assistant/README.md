@@ -29,5 +29,8 @@ The go-e chargers and controller are set up as described in
 The Solis inverter is set up as described in
 [solarman](components/custom-integrations/integrations/solarman.md).
 
+The Bresser weather station is set up as described in
+[personal_weather_station](components/custom-integrations/integrations/personal_weather_station.md).
+
 The Volkswagen ID.Buzz is set up as described in
 [vag_connect](components/custom-integrations/integrations/vag_connect.md).

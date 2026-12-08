@@ -68,7 +68,7 @@ Kubernetes upgrade:
 
 ```bash
 VERSION=vX.Y.Z
-NODE_1=192.168.0.20
+NODE_1=192.168.1.20
 
 talosctl upgrade-k8s -n ${NODE_1} --to ${VERSION} --dry-run
 ```
